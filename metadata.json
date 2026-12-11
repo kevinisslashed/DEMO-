@@ -1,0 +1,6 @@
+{
+  "name": "Vektor BD",
+  "description": "Minimalist premium tech hardware dropshipping storefront and operations console for Bangladesh with bKash, Nagad, and Cash on Delivery checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
